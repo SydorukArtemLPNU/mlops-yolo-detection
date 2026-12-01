@@ -1,0 +1,6 @@
+outs:
+- md5: 6fa64d701575209d9ba6ef45c6ffdda8.dir
+  size: 11014324
+  nfiles: 2
+  hash: md5
+  path: model
