@@ -1,0 +1,15 @@
+.git/
+.dvc/
+.venv/
+datasets/
+notebooks/
+artifacts/
+data/
+runs/
+lab03_console/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pt
+*.onnx
+*.log

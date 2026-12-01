@@ -27,3 +27,7 @@ data/raw/
 data/processed/
 # Smoke test downloaded image
 bus.jpg
+
+# Lab 05 inference inputs and results
+data/inference/input/
+data/inference/output/
